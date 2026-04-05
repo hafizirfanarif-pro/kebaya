@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jb Kebaya & Collection</title>
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!--
+
+Tooplate 2156 Graphite Creative
+
+https://www.tooplate.com/view/2156-graphite-creative
+
+Free HTML CSS Template
+
+-->
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo-area">
+                <div class="logo-vector"><img src="images/logo.png" width="60" alt=""></div>
+                <div class="logo-text">
+                    <h1>Jb Kebaya & Collection</h1>
+                </div>
+            </a>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="service.html">Pelayanan</a>
+                <a href="koleksi.html">Koleksi</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- HERO SECTION -->
+        <section id="home" class="section-hero">
+            <div class="hero-container">
+                <div class="hero-left">
+                    <h2>Kebaya & Busana Eksklusif dengan Sentuhan Elegan dan Kenyamanan</h2>
+                    <div class="hero-line"></div>
+                    <p>JB Kebaya & Collection menghadirkan kebaya dan busana wanita custom yang
+                        dirancang dengan detail, kenyamanan, dan karakter personal untuk setiap
+                        momen istimewa Anda.
+                    </p>
+                    <p class="fs-5">Kami percaya bahwa busana bukan hanya tentang keindahan, tetapi juga
+                        tentang rasa nyaman dan kepercayaan diri. Setiap desain JB Kebaya &
+                        Collection dibuat secara personal, menyesuaikan karakter, kebutuhan, dan
+                        keinginan pelanggan, dengan kualitas bahan dan pengerjaan yang terbaik.
+                    </p>
+                    <div class="d-flex gap-2">
+                        <a href="#" class="cta-button d-flex gap-2"><i class="bi bi-whatsapp fs-4"></i><span>Konsultasikan Desain Anda Sekarang</span></a>
+                        <a href="tentang.html" class="cta-button d-flex gap-2"><i class="bi bi-eye fs-4"></i><span>Tentang kami</span></a>
+                        
+                    </div>
+                </div>
+                <div class="slider-container">
+                    <div class="slide active" data-fallback="Design Workspace">
+                        <img src="images/slide/IMG_2015.jpg" alt="Kebaya">
+                    </div>
+                    <div class="slide" data-fallback="Creative Work">
+                        <img src="images/slide/IMG_5641.jpg" alt="Kebaya">
+                    </div>
+                    <div class="slide" data-fallback="Web Design">
+                        <img src="images/slide/IMG_8385.jpg" alt="Kebaya">
+                    </div>
+                    <div class="slider-dots">
+                        <div class="dot active" onclick="currentSlide(0)"></div>
+                        <div class="dot" onclick="currentSlide(1)"></div>
+                        <div class="dot" onclick="currentSlide(2)"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COLLECTION SECTION -->
+        <section id="collection" class="section-portfolio">
+            <div class="portfolio-container">
+                <h2 class="section-title">Koleksi Kami</h2>
+                <p class="section-title">Setiap koleksi JB Kebaya & Collection merupakan hasil karya yang dikerjakan
+                    dengan ketelitian dan sentuhan personal.
+                </p>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <img src="images/koleksi/kebaya-pengantin.JPG" alt="Project Alpha" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Kebaya Pengantin</h3>
+                            <a href="koleksi.html" class="cta-button-koleksi"><i class="bi bi-eye"></i>&nbsp;&nbsp; Lihat
+                                Desain Lainnya</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="images/koleksi/modern.JPG" alt="Project Alpha" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Kebaya Modern</h3>
+                            <a href="koleksi.html" class="cta-button-koleksi"><i class="bi bi-eye"></i>&nbsp;&nbsp; Lihat
+                                Desain Lainnya</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="images/koleksi/dress.JPG" alt="Project Alpha" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Dress</h3>
+                            <a href="koleksi.html" class="cta-button-koleksi"><i class="bi bi-eye"></i>&nbsp;&nbsp; Lihat
+                                Desain Lainnya</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="images/koleksi/evening-grown.JPG" alt="Project Alpha" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Evening Grown</h3>
+                            <a href="koleksi.html" class="cta-button-koleksi"><i class="bi bi-eye"></i>&nbsp;&nbsp; Lihat
+                                Desain Lainnya</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="images/koleksi/etnik-kotemporer.JPG" alt="Project Alpha" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Etnik Kotemporer</h3>
+                            <a href="koleksi.html" class="cta-button-koleksi"><i class="bi bi-eye"></i>&nbsp;&nbsp; Lihat
+                                Desain Lainnya</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="images/koleksi/kebaya-labuh.JPG" alt="Project Alpha" loading="lazy">
+                        <div class="portfolio-label">
+                            <h3>Kebaya Labuh</h3>
+                            <a href="koleksi.html" class="cta-button-koleksi"><i class="bi bi-eye"></i>&nbsp;&nbsp; Lihat
+                                Desain Lainnya</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORK SECTION -->
+        <section class="section-work my-5">
+            <h2 class="section-title">How It Work</h2>
+
+            <div class="work-container">
+                <div class="work-content">
+                    <ol class="list-group list-group-numbered list-group-flush">
+                        <li
+                            class="list-group-item bg-transparent text-light d-flex justify-content-between align-items-start">
+                            <div class="ms-2 me-auto">
+                                <h3 class="fw-bold">Konsultasi</h3>
+                                <p class="fs-4">
+                                    Hubungi kami melalui WhatsApp atau Instagram untuk diskusi awal.
+                                </p>
+                            </div>
+
+                        </li>
+                        <li
+                            class="list-group-item bg-transparent text-light d-flex justify-content-between align-items-start">
+                            <div class="ms-2 me-auto">
+                                <h3 class="fw-bold">Diskusi Desain</h3>
+                                <p class="fs-4">
+                                    Menentukan konsep, model, bahan, dan detail busana.
+                                </p>
+                            </div>
+
+                        </li>
+                        <li
+                            class="list-group-item bg-transparent text-light d-flex justify-content-between align-items-start">
+                            <div class="ms-2 me-auto">
+                                <h3 class="fw-bold">Pengukuran</h3>
+                                <p class="fs-4">
+                                    Pengambilan ukuran untuk hasil yang pas dan nyaman.
+                                </p>
+                            </div>
+                        </li>
+                        <li
+                            class="list-group-item bg-transparent text-light d-flex justify-content-between align-items-start">
+                            <div class="ms-2 me-auto">
+                                <h3 class="fw-bold">Proses Pengerjaan</h3>
+                                <p class="fs-4">
+                                    Busana dikerjakan dengan detail dan ketelitian.
+                                </p>
+                            </div>
+                        </li>
+                        <li
+                            class="list-group-item bg-transparent text-light d-flex justify-content-between align-items-start">
+                            <div class="ms-2 me-auto">
+                                <h3 class="fw-bold">Fitting & Finishing</h3>
+                                <p class="fs-4">
+                                    Penyesuaian akhir untuk memastikan hasil terbaik.
+                                </p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="testimonial-section py-5">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h2 class="text-gold">Apa Kata Mereka</h2>
+                    <p class="text-light">Kepuasan pelanggan adalah prioritas utama kami dalam setiap jahitan.</p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="testimonial-card p-4 text-center">
+                            <img src="images/testimonials/reviewer-2.jpg" class="rounded-circle mb-3 border-gold"
+                                alt="Customer 1">
+                            <h5 class="text-white">Siti Sarah</h5>
+                            <p class="text-gold small">Pengantin</p>
+                            <p class=" italic">"Kebaya yang luar biasa! Detail payetnya sangat rapi dan pas di
+                                badan. Membuat hari pernikahan saya semakin spesial."</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="testimonial-card p-4 text-center">
+                            <img src="images/testimonials/reviewer-3.jpg" class="rounded-circle mb-3 border-gold"
+                                alt="Customer 2">
+                            <h5 class="text-white">Andini Putri</h5>
+                            <p class="text-gold small">Wisuda</p>
+                            <p class=" italic">"Pelayanannya ramah dan hasil kebayanya sangat modern. Tema
+                                gelap di websitenya juga mempermudah saya memilih warna kain."</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="testimonial-card p-4 text-center">
+                            <img src="images/testimonials/reviewer-1.jpg" class="rounded-circle mb-3 border-gold"
+                                alt="Customer 3">
+                            <h5 class="text-white">Hendra Setiadi</h5>
+                            <p class="text-gold small">Acara Formal</p>
+                            <p class=" italic">"Kualitas butik bintang lima. Tidak menyesal pesan kebaya di
+                                sini, bahannya dingin dan nyaman dipakai seharian."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="section-contact">
+            <div class="contact-container">
+                <div class="contact-form">
+                    <h3 class="section-title">FAQ</h3>
+                    <div class="faq-container">
+                        <div class="faq-content">
+                            <div class="accordion accordion-flush" id="accordionExample">
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                            data-bs-target="#collapseOne" aria-expanded="true"
+                                            aria-controls="collapseOne">
+                                            Apakah bisa custom desain?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseOne" class="accordion-collapse collapse"
+                                        data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            <strong>Ya,</strong> semua busana dibuat secara custom sesuai keinginan
+                                            pelanggan.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                                            aria-expanded="false" aria-controls="collapseTwo">
+                                            Berapa lama proses pengerjaan?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseTwo" class="accordion-collapse collapse"
+                                        data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            Waktu pengerjaan disesuaikan dengan <strong>desain dan tingkat kerumitan
+                                                busana.</strong>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseThree"
+                                            aria-expanded="false" aria-controls="collapseThree">
+                                            Apakah menerima pemesanan luar kota?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseThree" class="accordion-collapse collapse"
+                                        data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            <strong>Ya,</strong> kami melayani pemesanan dari dalam dan luar kota.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="accordion-item">
+                                    <h2 class="accordion-header">
+                                        <button class="accordion-button collapsed" type="button"
+                                            data-bs-toggle="collapse" data-bs-target="#collapseFour"
+                                            aria-expanded="false" aria-controls="collapseFour">
+                                            Bagaimana sistem pembayaran?
+                                        </button>
+                                    </h2>
+                                    <div id="collapseFour" class="accordion-collapse collapse"
+                                        data-bs-parent="#accordionExample">
+                                        <div class="accordion-body">
+                                            Pembayaran dilakukan dengan <i>sistem uang muka</i> (DP) sebagai tanda jadi
+                                            pemesanan. Pelunasan dilakukan setelah proses pengerjaan selesai atau sesuai
+                                            kesepakatan bersama.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-info">
+                    <h3>Hubungi Kami</h3>
+                    <p>Hubungi kami untuk konsultasi dan pemesanan:</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <label>Email</label>
+                            @jbkebaya_collection
+                        </div>
+                        <div class="contact-item">
+                            <label>WhatsApp</label>
+                            <a href="wa.me/6288261408671">088261408671</a>
+                        </div>
+                        <div class="contact-item">
+                            <label>Lokasi</label>
+                            <label>jl. Bunga Rampai Raya Simalingkar B, Medan, Sumatera Utara</label>
+                        </div>
+                        <div class="contact-item">
+                            <label>Jam Operasional</label>
+                            <p>Senin – Sabtu | 09.00 – 18.00 WIB (By appointment)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Jb Kebaya & Collection. All rights reserved. | Designed with Bootstrap</p>
+    </footer>
+
+    <!-- <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script> -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
